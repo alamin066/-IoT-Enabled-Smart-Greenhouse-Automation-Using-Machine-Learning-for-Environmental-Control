@@ -1,0 +1,2 @@
+# -IoT-Enabled-Smart-Greenhouse-Automation-Using-Machine-Learning-for-Environmental-Control
+The project focuses on an IoT-based smart greenhouse using an ESP8266 to monitor temperature, humidity, soil moisture, gas levels, and light intensity. Sensor data is sent to a local machine-learning server, where a multi-output Random Forest model controls the water pump, exhaust fan, and roof system, improving crop health and energy efficiency.
